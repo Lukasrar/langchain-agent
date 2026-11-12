@@ -1,0 +1,23 @@
+[project]
+name = "langchain-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "black>=25.11.0",
+    "isort>=6.1.0",
+    "langchain>=1.0",
+    "langchain-ollama>=0.3.10",
+    "langchain-openai>=0.3.35",
+    "langchain-tavily>=0.2.11",
+    "python-dotenv>=1.2.1",
+    "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+langchain-agent = "langchain_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
