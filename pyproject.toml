@@ -1,7 +1,7 @@
 [project]
 name = "langchain-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "A LangChain agent that searches LinkedIn for remote React and FastAPI job openings using Tavily and Ollama"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
